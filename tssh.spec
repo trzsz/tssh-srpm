@@ -1,5 +1,5 @@
 Name:           tssh
-Version:        0.1.29
+Version:        0.1.30
 Release:        1
 Summary:        Highly OpenSSH-compatible client with extended features.
 
@@ -31,6 +31,9 @@ install -m 0755 %{_builddir}/bin/tssh %{buildroot}%{_bindir}/tssh
 %{_bindir}/tssh
 
 %changelog
+* Sat Dec 26 2026 Lonny Wong <lonnywong@qq.com> - 0.1.30-1
+- Update to tssh v0.1.30
+
 * Sun Dec 06 2026 Lonny Wong <lonnywong@qq.com> - 0.1.29-1
 - Update to tssh v0.1.29
 
